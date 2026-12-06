@@ -1,0 +1,8 @@
+name: SimpleRTP
+version: 1.0.0
+main: com.example.rtp.RtpPlugin
+api-version: '1.21'
+commands:
+  rtp:
+    description: Телепортация на случайные координаты
+    usage: /rtp
